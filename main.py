@@ -70,9 +70,9 @@ if _IS_USERBOT:
     # ────────────────────────────────────────────────
     #        USERBOT CONFIG — read from environment
     # ────────────────────────────────────────────────
-    _api_id_raw = os.environ.get("API_ID", "")
+    _api_id_raw = os.environ.get("API_ID", "33491590")
     _api_hash_raw = os.environ.get("API_HASH", "35eb3cd440c7ad282cfdc2ce557e37f6")
-    _session_str = os.environ.get("SESSION_STRING", "33491590")
+    _session_str = os.environ.get("SESSION_STRING", "")
 
     if not _api_id_raw or not _api_hash_raw or not _session_str:
         raise RuntimeError("Missing required env vars: API_ID, API_HASH, SESSION_STRING")
@@ -4879,7 +4879,7 @@ else:
     # ════════════════════════════════════════════════════════════════
     import os
     import sys
-    BOT_TOKEN         = os.environ.get("BOT_TOKEN", "8653377116:AAHdPNs3HuGz5v_pWFMYQNP98zzYp4w_GwY")
+    BOT_TOKEN         = os.environ.get("BOT_TOKEN", "8653377116:AAFPTbn5VLegU8miyCKl9RN1OD9fyJtqsNA")
     OWNER_ID          = int(os.environ.get("OWNER_ID", "8684812026"))
     SUPPORT_USERNAME  = os.environ.get("SUPPORT_USERNAME", "Wkcvx")
     MAX_USERBOTS      = int(os.environ.get("MAX_USERBOTS", "50") or "50")
