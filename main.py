@@ -4879,9 +4879,9 @@ else:
     # ════════════════════════════════════════════════════════════════
     import os
     import sys
-    BOT_TOKEN         = os.environ.get("BOT_TOKEN", "8756703318:AAGuVu3dIKDqwhjdr6XLn-wM3rxGW4D9tiw")
-    OWNER_ID          = int(os.environ.get("OWNER_ID", "8797691602"))
-    SUPPORT_USERNAME  = os.environ.get("SUPPORT_USERNAME", "Wkcvx")
+    BOT_TOKEN         = os.environ.get("BOT_TOKEN", "9238988581:AAGWljgvuM5XUOTo2L_lM4TzavnM7neOYWo")
+    OWNER_ID          = int(os.environ.get("OWNER_ID", "9031941475"
+    SUPPORT_USERNAME  = os.environ.get("SUPPORT_USERNAME", "@cutusid")
     MAX_USERBOTS      = int(os.environ.get("MAX_USERBOTS", "50") or "50")
     TELEGRAM_API_ID   = int(os.environ.get("TELEGRAM_API_ID", "35378028"))
     TELEGRAM_API_HASH = os.environ.get("TELEGRAM_API_HASH", "94d5c73a29abe20afe9676e885f7bb2c")
